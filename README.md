@@ -124,17 +124,7 @@ A detailed breakdown of the model's metrics per class:
 
 ![Classification Report](assets/classification_report.png)
 
-### Sample Predictions
-Real-time qualitative evaluation showing True vs. Predicted classes:
-
-![Sample Predictions](assets/sample_predictions.png)
-
 ## 🔮 Future Scope
 * **Mobile Application**: Deploying the model using TensorFlow Lite for on-the-go waste classification via smartphones.
 * **Hardware Integration**: Integrating the vision system with an IoT-based smart dustbin or robotic sorting arm (e.g., using Raspberry Pi or Arduino).
 * **Expanded Dataset**: Incorporating more diverse classes such as E-waste, Organic waste, and Hazardous waste to increase the system's utility.
-
-## 👨‍💻 Author
-**[Your Name / AICTE Intern]**
-* GitHub: [@your-username](https://github.com/your-username)
-* LinkedIn: [Your Profile](https://linkedin.com/in/your-profile)
